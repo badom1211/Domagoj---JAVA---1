@@ -1,0 +1,6 @@
+Sifra;Naziv;ECTS
+OOP1;Objektno programiranje 1;6
+PIT1;Programiranje i tehnike 1;5
+MAT2;Matematika 2;7
+BAS1;Baze podataka 1;6
+ENG1;Engleski jezik 1;4

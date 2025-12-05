@@ -1,0 +1,6 @@
+Ime;Prezime;Godina;Naslov;Email;Telefon;Ulica;Grad;Zip
+Marko;Marić;1978;doc.dr.sc.;marko@tvz.hr;013001001;Vukovarska 10;Zagreb;10000
+Ivana;Ivić;1980;dr.sc.;ivana@tvz.hr;013001002;Savska 20;Zagreb;10000
+Petar;Perić;1975;izv.prof.dr.sc.;petar@tvz.hr;013001003;Jurišićeva 7;Zagreb;10000
+Maja;Majić;1985;doc.dr.sc.;maja@tvz.hr;013001004;Draškovićeva 12;Zagreb;10000
+Toni;Tonić;1977;prof.dr.sc.;toni@tvz.hr;013001005;Heinzelova 60;Zagreb;10000

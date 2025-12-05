@@ -1,0 +1,6 @@
+JMBAG;Ime;Prezime;Godina;Email;Telefon;Ulica;Grad;Zip
+001;Ana;Anić;2003;ana@primjer.hr;091111111;Ilica 1;Zagreb;10000
+002;Boris;Borić;2002;boris@primjer.hr;092222222;Zagrebačka 2;Zagreb;10000
+003;Ceda;Cedić;2005;ceda@primjer.hr;093333333;Riječka 3;Rijeka;51000
+004;Dora;Dorić;2001;dora@primjer.hr;094444444;Splitska 4;Split;21000
+005;Ena;Enić;2004;ena@primjer.hr;095555555;Osječka 5;Osijek;31000
